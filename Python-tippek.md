@@ -2,9 +2,10 @@
 * Jupyterben a cellák közös névtérben futnak (tehát nem kell többször importálni).
 * nem felügyelt erőforrások automatikus kezeléséhez léteznek context managerek, pl.
 
+~~~
     with open("filename") as f:
         f.read()
-
+~~~
   * exception esetén is bezáródik
 * az input és az output formátumokra vonatkozó előírásokat minden esetben be kell tartani. Most TAB volt, ez általában a legjobb elválasztó, mert olvasható marad a fájl és normál szövegben nem nagyon fordul elő TAB, ha igen, akkor is rendszerint helyettesíthető szóközzel.
 * ha inline akartok plottolni, akkor kell egy magic sor:
