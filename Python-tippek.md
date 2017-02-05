@@ -3,7 +3,7 @@
 * PEP8 Python style guide. Általánosan elfogadott és nagyon elterjedt, érdemes minél előbb rászokni. 
 * nem felügyelt erőforrások automatikus kezeléséhez léteznek context managerek, pl.
 
-~~~
+~~~ python
     with open("filename") as f:
         f.read()
 ~~~
@@ -12,7 +12,7 @@
 * sokféle string formázási lehetőség van Pythonban, talán a format string a "legpythonikusabb"
 * ugyan a nyelv nem követeli meg, érdemes függvényeket írni, de ezt gondolom nem kell túlmagyarázni. Általában így szokták megoldani:
 
-~~~
+~~~ python
 def main():
     # do awesome stuff
     pass
@@ -32,6 +32,8 @@ Ezzel garantáljuk, hogy csak akkor hívódik a main függvény, ha konkrétan a
 * Jupyterben a cellák közös névtérben futnak (tehát nem kell többször importálni).
 * ha inline akartok plottolni, akkor kell egy magic sor:
 
+~~~ python
     %matplotlib inline
+~~~
 
 * egyébként mindenféle vizualizáció most a kevésbé lényeges feladatok közé tartozik,
