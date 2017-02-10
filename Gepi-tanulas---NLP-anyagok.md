@@ -2,6 +2,12 @@
 
 * [Deep learning for NLP Oxford kurzu](https://github.com/oxford-cs-deepnlp-2017/lectures) - diasorok és videók. Az alapoktól indul, viszonylag gyors tempóban.
 
+## Deep learning középhaladó témák
+
+* [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
+* [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+
+
 # Általános gépi tanulás
 
 ## Stanford ML kurzus
