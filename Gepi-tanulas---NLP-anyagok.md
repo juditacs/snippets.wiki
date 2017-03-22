@@ -1,6 +1,8 @@
 # Deep learning
 
 * [Deep learning for NLP Oxford kurzus](https://github.com/oxford-cs-deepnlp-2017/lectures) - diasorok és videók. Az alapoktól indul, viszonylag gyors tempóban.
+* [Stanford deep learning kurzus 2016](http://cs224d.stanford.edu/)
+* [Stanford deep learning kurzus 2017](http://web.stanford.edu/class/cs224n/)
 
 ## Deep learning középhaladó témák
 
