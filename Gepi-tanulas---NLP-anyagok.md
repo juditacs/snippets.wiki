@@ -9,6 +9,11 @@
 * [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 * [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 
+## Deep learning vegyes cikkek
+
+* [Arjovsky et al. 2017: Wasserstein GAN cikk read-through](http://www.alexirpan.com/2017/02/22/wasserstein-gan.html)
+  * a cikket magyarázza kicsit emészthetőbb formában
+
 ## RNN
 
 * [7 részes Tensorflow RNN tutorial](https://medium.com/@erikhallstrm/hello-world-rnn-83cd7105b767#.s6ojcnmes)
