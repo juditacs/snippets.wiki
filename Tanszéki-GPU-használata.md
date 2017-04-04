@@ -17,7 +17,7 @@ Ha jót akarsz magadnak, akkor nem használsz IDE-t minden minimális módosít�
 
 A futó processzeidet mindig érdemes monitorozni. Kézzel a `htop` segítségével tudod nézni, hogy CPU és memóriahasználatban hogy állsz, a GPU használatát pedeg az `nvidia-smi` jeleníti meg.
 
-Hosszabb feldolgozások (sok millió soros fájlok) esetén mindig logold a haladást, különben nehéz megmondani, hogy mennyi van még hátra. Ennek legegyszerűbb módja egymillió soronként egy debug üzenet írása az STDER-re (sosem az STDOUT-ra, tehát nem `print("{}".format(line_counter)` ). A Python `logging` modul biztosít további lehetőségeket.
+Hosszabb feldolgozások (sok millió soros fájlok) esetén mindig logold a haladást, különben nehéz megmondani, hogy mennyi van még hátra. Ennek legegyszerűbb módja egymillió soronként egy debug üzenet írása az STDERR-re (sosem az STDOUT-ra, tehát nem `print("{}".format(line_counter)` ). A Python `logging` modul biztosít további lehetőségeket.
 
 # Kérdések
 
