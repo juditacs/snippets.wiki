@@ -53,7 +53,7 @@ Windows alatt nem tudom hogyan kell port forwardolni, ha valaki tudja, ne tartsa
 
 A jupyter új verziója betesz egy tokent az url-be, és kiírja a tokennel ellátott url-t indítás után. Ezt kell használni a lokál gépen a kedvenc böngészőnkben:
 
-   http://0.0.0.0:8088/?token=<hosszú token>
+    http://0.0.0.0:8088/?token=<hosszú token>
 
 A Jupyter hajlamos szépen lassan elfogyasztani a memóriát, főleg, ha GPU-t is használunk, ezért ha nem használod, kérlek állítsd le.
 
@@ -86,3 +86,7 @@ Legegyszerűbben az `at` paranccsal lehet időzíteni egy adott parancsot, a `cr
 ## Windows-om van, milyen ssh klienst használjak?
 
 A MobaXterm-et szokták dícsérni.
+
+## Lefoglaltam a gépet, de még valaki más használja VAGY mindjárt lejár az időm, de még nem fejeződött be a futtatásom.
+
+Erre még nincs kialakult policy, nyilván nem fogjuk azonnal kilőni a processzeket, de nem is dícsérjük meg az illetőt, akinek túllóg. Ha nagyon belelóg valakiébe, akkor esetleg meg lehet beszélni egy cserét.
