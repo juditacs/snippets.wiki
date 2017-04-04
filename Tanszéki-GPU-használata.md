@@ -28,3 +28,7 @@ Amennyiben nem használt GPU-t a processzed és a memóriahasználat se lesz nag
     nice -n 20 <parancs>
 
 Már futó processz prioritását a `renice` paranccsal lehet megváltoztatni.
+
+## Lefoglaltam X időszakra, de nem leszek gép előtt az időszak kezdetén.
+
+Legegyszerűbben az `at` paranccsal lehet időzíteni egy adott parancsot, a `crontab` szolgáltat jóval több lehetőséget: https://www.howtogeek.com/101288/how-to-schedule-tasks-on-linux-an-introduction-to-crontab-files/
