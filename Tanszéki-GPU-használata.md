@@ -49,6 +49,8 @@ Port forward a lokális 8088-as portra (nem kötelező ugyanazt a portot haszná
 
     ssh -L 8088:localhost:8088 <szerver elérhetőség> -N
 
+Windows alatt nem tudom hogyan kell port forwardolni, ha valaki tudja, ne tartsa magában.
+
 A jupyter új verziója betesz egy tokent az url-be, és kiírja a tokennel ellátott url-t indítás után. Ezt kell használni a lokál gépen a kedvenc böngészőnkben:
 
    http://0.0.0.0:8088/?token=<hosszú token>
@@ -61,6 +63,14 @@ Jupyter VIM plugin: https://github.com/lambdalisue/jupyter-vim-binding
 
 # Kérdések
 
+## Hogy érem el a gépet?
+
+Kérésre készítek usert és megadom a gép elérhetőségét.
+
+## Hová tehetem az adataimat?
+
+A saját home-odba dolgozz. A `cd` parancs paraméter nélkül a saját home-odba lép be (egyébként belépés után is oda kerülsz).
+
 ## Szeretnék több napos processzt indítani, hogyan tehetem meg?
 
 Amennyiben nem használt GPU-t a processzed és a memóriahasználat se lesz nagyon nagy, nyugodtan indíthatsz hosszabb feldolgozásokat, de állítsd a prioritását alacsonyabbra:
@@ -72,3 +82,7 @@ Már futó processz prioritását a `renice` paranccsal lehet megváltoztatni.
 ## Lefoglaltam X időszakra, de nem leszek gép előtt az időszak kezdetén.
 
 Legegyszerűbben az `at` paranccsal lehet időzíteni egy adott parancsot, a `crontab` szolgáltat jóval több lehetőséget: https://www.howtogeek.com/101288/how-to-schedule-tasks-on-linux-an-introduction-to-crontab-files/
+
+## Windows-om van, milyen ssh klienst használjak?
+
+A MobaXterm-et szokták dícsérni.
