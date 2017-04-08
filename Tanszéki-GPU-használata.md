@@ -61,6 +61,16 @@ Jupyter témák: https://github.com/dunovank/jupyter-themes
 
 Jupyter VIM plugin: https://github.com/lambdalisue/jupyter-vim-binding
 
+## Keras futtatás egy GPU-n
+
+A gépben két GPU van, amit a keras alapértelmezetten egyszerre használ. Azt kérjük, hogy egyelőre használjatok csak egyszerre egyet.
+
+A `CUDA_VISIBLE_DEVICES` környezeti változóval lehet beállítani, hogy melyik kártyát használja. A kártyákat használatát az `nvidia-smi` paranccsal lehet megnézni.
+
+Például az 0-s kártya foglaltsága esetén, a következő paranccsal lehet csak az 1-es kártyát használni:
+
+    CUDA_VISIBLE_DEVICES="1" python szuperscriptem.py
+
 # Kérdések
 
 ## Hogy érem el a gépet?
