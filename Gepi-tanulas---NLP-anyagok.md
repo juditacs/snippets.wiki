@@ -11,7 +11,7 @@
 
 ## Deep learning blogok
 
-*[WildML blog](http://www.wildml.com/)
+* [WildML blog](http://www.wildml.com/)
 
 ## Deep learning vegyes cikkek
 
