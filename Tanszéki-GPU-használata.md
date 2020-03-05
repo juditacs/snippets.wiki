@@ -21,21 +21,9 @@ Hosszabb feldolgozások (sok millió soros fájlok) esetén mindig logold a hala
 
 # Python környezet
 
-## virtualenv, virtualenvwrapper
+## conda
 
-A központ Python install helyett mindenkinek saját virtualenvben kell dolgoznia. A `virtualenv` egy olyan elkülönített Python környezet, amibe a rendszertől függetlenül, sudo jog nélkül lehet csomagokat telepíteni. A különböző virtualenvek egymást nem befolyásolják. A virtualenv dokumentációja itt található: https://virtualenv.pypa.io/en/stable/
-
-Létezik egy `virtualenvwrapper` nevű scriptgyűjtemény, ami megkönnyíti a virtualenvek használatát (de nélküle se nehéz boldogulni), ennek dokumentációja itt található: https://virtualenvwrapper.readthedocs.io/en/latest/
-
-Arra érdemes figyelni, hogy az `virtualenv`, illetve az `mkvirtualenv` (ezt a virtualenvwrapper szolgáltatja) alapértelmezetten Python2-es envet hoz létre. A `-p` kapcsolóval lehet megadni, hogy melyik python interpretert használja:
-
-    mkvirtualenv azenpicienvem -p /usr/bin/python3
-
-## pip
-
-A Python alapértelmezett csomagkezelőjével sudo jog nélkül tudtok telepíteni csomagokat
-
-    pip install tensorflow-gpu
+A központ Python install helyett mindenkinek saját környezetben kell dolgoznia. Mi a condát ajánljuk. A minimál verzió, a Miniconda [innen](https://docs.conda.io/en/latest/miniconda.html) tölthető le. A Miniconda a globális python környezetet egy lokálisra cseréli, amivel tudtok telepíteni csomagokat a többiektől függetlenül.
 
 ## Jupyter
 
@@ -45,7 +33,7 @@ Jupyter indítása a szerveren a 8088-as porton (ha foglalt a port, akkor a köv
 
     jupyter notebook --port=8088 --ip=0.0.0.0 --no-browser
 
-Port forward a lokális 8088-as portra (nem kötelező ugyanazt a portot használni, mint a szerveren, csak akkor a tokenes url-ben is át kell írni):
+Port forward a lokális 8088-as portra Linuxon (nem kötelező ugyanazt a portot használni, mint a szerveren, csak akkor a tokenes url-ben is át kell írni):
 
     ssh -L 8088:localhost:8088 <szerver elérhetőség> -N
 
@@ -61,7 +49,7 @@ Jupyter témák: https://github.com/dunovank/jupyter-themes
 
 Jupyter VIM plugin: https://github.com/lambdalisue/jupyter-vim-binding
 
-## Keras futtatás egy GPU-n
+## Futtatás egy GPU-n
 
 A gépben két GPU van, amit a keras alapértelmezetten egyszerre használ. Azt kérjük, hogy egyelőre használjatok csak egyszerre egyet.
 
@@ -99,4 +87,4 @@ A MobaXterm-et szokták dícsérni.
 
 ## Lefoglaltam a gépet, de még valaki más használja VAGY mindjárt lejár az időm, de még nem fejeződött be a futtatásom.
 
-Erre még nincs kialakult policy, nyilván nem fogjuk azonnal kilőni a processzeket, de nem is dícsérjük meg az illetőt, akinek túllóg. Ha nagyon belelóg valakiébe, akkor esetleg meg lehet beszélni egy cserét.
+Erre még nincs kialakult policy, nyilván nem fogjuk azonnal kilőni a processzeket, de nem is dícsérjük meg az illetőt, akinek túlmegy az idején. Ha nagyon belelóg valakiébe, akkor esetleg meg lehet beszélni egy cserét. A legtöbb felhasználót megtalálod a slacken.
