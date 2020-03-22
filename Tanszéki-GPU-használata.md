@@ -37,7 +37,11 @@ Port forward a lokális 8088-as portra Linuxon (nem kötelező ugyanazt a portot
 
     ssh -L 8088:localhost:8088 <szerver elérhetőség> -N
 
-Windows alatt nem tudom hogyan kell port forwardolni, ha valaki tudja, ne tartsa magában.
+Windows alatt parancssoros ssh-val ugyanígy működik (PowerShell-ben talán alapból van (???)).  
+
+Ha az ssh port eltér az alapértelmezett 22-től, akkor ezt szükséges megadni valamint ugyanígy a felhasználó nevet is. 
+
+    ssh -L 8088:localhost:8088 <felhasználó név>@<szerver elérhetőség> -p <ssh port> -N
 
 A jupyter új verziója betesz egy tokent az url-be, és kiírja a tokennel ellátott url-t indítás után. Ezt kell használni a lokál gépen a kedvenc böngészőnkben:
 
@@ -47,7 +51,16 @@ A Jupyter hajlamos szépen lassan elfogyasztani a memóriát, főleg, ha GPU-t i
 
 Jupyter témák: https://github.com/dunovank/jupyter-themes
 
-Jupyter VIM plugin: https://github.com/lambdalisue/jupyter-vim-binding
+Jupyter VIM plugin: https://github.com/lambdalisue/jupyter-vim-binding  
+
+## TensorBoard  
+
+Lehetőség van grafikonok valósidejű megjelenítésére TensorBoard segítségével is (PyTorch-al is működik).
+A port forwardolás hasonlóan történik a Jupyter notebook-nál leírtakhoz.  
+
+Futtatás, a host ne maradjon le:  
+
+    tensorboard --logdir runs --host 0.0.0.0 --port <opcionális port>
 
 ## Futtatás egy GPU-n
 
